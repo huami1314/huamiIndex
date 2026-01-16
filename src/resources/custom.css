@@ -1,0 +1,19 @@
+@import url("https://cdn.jsdmirror.com/npm/lxgw-wenkai-screen-webfont/style.css");
+
+:root {
+  --font-heading: "LXGW WenKai Screen", "LXGW WenKai", "Noto Sans SC", "PingFang SC",
+    "SF Pro Display", sans-serif !important;
+  --font-body: "LXGW WenKai Screen", "LXGW WenKai", "Noto Sans SC", "PingFang SC",
+    "SF Pro Display", sans-serif !important;
+  --font-label: "LXGW WenKai Screen", "LXGW WenKai", "Noto Sans SC", "PingFang SC",
+    "SF Pro Display", sans-serif !important;
+  --font-code: "LXGW WenKai Screen", "LXGW WenKai", "Noto Sans SC", "PingFang SC",
+    "SF Pro Display", monospace !important;
+}
+
+html,
+body,
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
